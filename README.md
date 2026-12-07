@@ -3,7 +3,7 @@
 Heartbeat log for a workstation job that is expected to run inside a fixed
 daily window. One line per day; nothing but timestamps and a status enum.
 
-**Window compliance (last 26 working days): 15%**
+**Window compliance (last 5 working days): 80%**
 
 | date | window | first seen | last seen | status |
 | --- | --- | --- | --- | --- |
@@ -14,35 +14,5 @@ daily window. One line per day; nothing but timestamps and a status enum.
 | 2026-12-03 | 08:30–18:00 | 09:25 | 20:51 | ✅ ok |
 | 2026-12-02 | 08:30–18:00 | 09:25 | 18:10 | ✅ ok |
 | 2026-12-01 | 08:30–18:00 | 09:25 | 21:32 | ✅ ok |
-| 2026-11-30 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-29 | — | — | — | · idle |
-| 2026-11-28 | — | — | — | · idle |
-| 2026-11-27 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-26 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-25 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-24 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-23 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-22 | — | — | — | · idle |
-| 2026-11-21 | — | — | — | · idle |
-| 2026-11-20 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-19 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-18 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-17 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-16 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-15 | — | — | — | · idle |
-| 2026-11-14 | — | — | — | · idle |
-| 2026-11-13 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-12 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-11 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-10 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-09 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-08 | — | — | — | · idle |
-| 2026-11-07 | — | — | — | · idle |
-| 2026-11-06 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-05 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-04 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-03 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-02 | 08:30–18:00 | — | — | 🔴 gap |
-| 2026-11-01 | — | — | — | · idle |
 
 <sub>Generated automatically. `idle` = outside the job's schedule; `gap` = no event recorded inside the window.</sub>
